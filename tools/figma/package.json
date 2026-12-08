@@ -1,0 +1,8 @@
+{
+  "name": "aura-figma-extraction",
+  "private": true,
+  "type": "module",
+  "scripts": { "extract": "node extract.mjs" },
+  "engines": { "node": ">=24" },
+  "dependencies": { "fflate": "0.8.2", "kiwi-schema": "0.5.0" }
+}

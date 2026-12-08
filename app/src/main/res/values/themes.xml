@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Aura" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0C0D16</item>
+        <item name="android:colorAccent">#A995FF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
